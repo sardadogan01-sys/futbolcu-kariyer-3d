@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08110d">
+  <title>Futbolcu Kariyer Simülatörü 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="header" hidden></header>
+    <main id="main"></main>
+    <div id="actionbar" hidden></div>
+    <nav id="nav" hidden>
+      <button data-act="tab" data-arg="home"><span>📰</span>Günlük</button>
+      <button data-act="tab" data-arg="club"><span>🏟️</span>Kulüp</button>
+      <button data-act="tab" data-arg="stats"><span>📊</span>Gelişim</button>
+      <button data-act="tab" data-arg="life"><span>❤️</span>Yaşam</button>
+    </nav>
+  </div>
+  <div id="overlay"></div>
+  <div id="toast"></div>
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.min.js"></script>
+  <script defer src="match3d.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
